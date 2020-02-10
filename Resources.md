@@ -1,5 +1,3 @@
-# Resources #
-
 Must of this project has been a learning experience.  Though a professional web developer for many years from the 1990's to about 2010, I came to this project with somewhat dated skills.  The decade from 2010 to 2020 has seen rapid evolution in the software ecosystem and web development in particular.  By "ecosystem", I mean the collection of businesses and communities that develop and exchange software, information, training, design ideas, and other artifacts.  Here I have recorded some of the resources that helped me learn what I needed for this project.
 
 ## Software ##
