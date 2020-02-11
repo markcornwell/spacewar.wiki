@@ -5,16 +5,16 @@
 Our system is made up of a set of services that interact with the user through a web browser and each other.  We have decomposed our system into the following components:
 
 ## Welcome Server ##
-The entry URL for the user.  Visiting this URL sends an App that runs in the user's browser to provide a responsive interface.  The function of the welcome server is to simply deliver the App.  As such it can be served as a static website from a service such as Amazon S3.
+The entry URL for the user.  Visiting this URL sends an App that runs in the user's browser to provide a responsive interface.  The function of the welcome server is to simply deliver the App.  Thus, it can be served as static content from an economical cloud service such as Amazon S3.
 
 ## Welcome App ##
-The welcome app manages the user interface.  Is responsible for rendering the list of games available to the user.  It provides buttons, icons, and panels that the user manipulates to browse, create, and join games.
+The welcome app manages the user interface.  Is responsible for rendering the list of games available to the user.  It provides buttons, icons, and panels that the user manipulates to browse, create, and join games.  It functions by manipulating the dom tree and communicating out to cloud based services.
 
-## Matchmaker ##
-Manages the pairing of users.  Keeps track of user games created, games joined by other players.  Manages filling in the game cards for play, passes completed cards on to the instance manager, and connects the users to the executing game instances.
+## Matchmaker Service ##
+Manages the pairing of users.  Keeps track of user games created, games joined by other players.  Manages filling in the game cards for play, passes completed cards on to the instance manager, and connects the users to the executing game instances.  The matchmaker serializes its state out to the Game database.  This should help it to scale be more resilient.
 
 ## Instance Manager ##
-Accepts the completed pairings from the matchmaker and creates the game instances needed to support the user.  Instances will persist for a time long as one user is present.  Instances disappear when both users exit.
+Accepts the completed pairings from the matchmaker and starts game instances in containers associated with each pairing.  Instances will persist for a time long as one user is present, but will exit and be removed when both users leave.  We separated the instance manager from the Matchmaker as a simplification.  The Matchmaker only needs to concern itself with pairing users.  The Instance manager only needs to concern itself with managing containers for paired users.
 
 ## Game Server ##
 (Labelled Spacewar Server in the diagram). Manages the physics of the game.  The locations of the ships, physics, movement of missiles, collisions, etc.  Sends the state of the game to the game clients at about 60 frames a second to match the browser refresh rate.  Uses websockets for this communication.  Also receives the commands from the user's controls as communicated by the game clients executing in the browser.
