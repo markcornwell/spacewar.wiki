@@ -1,6 +1,6 @@
-This project has been a learning experience.  Though I've dones extensive web development for many years (mostly from the mid 1990's to about 2010) I came to this project seeking to refresh my skills.  Though the principles remain the same, machines don't execute principles.  You have to write the code. 
+This project has been a learning experience.  Though I've done pretty extensive web development for many years (mid 1990's to ~2010).  I came to this project seeking to refresh my skills. Though fundamental principles remain the same, machines don't execute principles.  You have to write code. 
 
-The period from 2010 to 2020 has seen rapid changes in how programmers work.  Lots of new languages, new tools, new libraries, more cloud, more open collaboration, tutorials on YouTube!  Here are some resources that helped me learn what I needed for this project, so far.
+The period from 2010 to 2020 saw rapid changes in how programmers work.  New languages, new tools, new libraries, more cloud, more open systems, more collaboration, more tutorials on YouTube!  Here are some resources that I found helpful.
 
 ## Software ##
 1. Sublime. Text editor for developers. <http://www.sublimetext.com>
@@ -14,9 +14,11 @@ The period from 2010 to 2020 has seen rapid changes in how programmers work.  Lo
 1. Amazon Web Services.  Cloud based tools for hosting services and content.
 1. React.  Client side javascript framework.
 1. React Hooks.  Functional style for React.
+1. Functional Programming in JavaScript.
 
 ## YouTube Videos ##
 1. Quick tutorial on REST using node.js/express/mongodb. <https://www.youtube.com/watch?v=fgTGADljAeg>
-2. React Hooks.
+1. React Hooks.
+1. Functional Programming in JavaScript
 
 
