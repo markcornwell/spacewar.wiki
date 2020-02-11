@@ -15,6 +15,7 @@ The period from 2010 to 2020 saw rapid changes in how programmers work.  New lan
 1. React.  Client side javascript framework.
 1. React Hooks.  Functional style for React.
 1. Functional Programming in JavaScript.
+1. Draw.io.  Cloud based diagram tool that integrates with GitHub.
 
 ## YouTube Videos ##
 1. Quick tutorial on REST using node.js/express/mongodb. <https://www.youtube.com/watch?v=fgTGADljAeg>
