@@ -12,8 +12,11 @@ The period from 2010 to 2020 has seen rapid changes in how programmers work.  Lo
 1. Docker.  Tool for packaging software into containers
 1. Docker-compose.  Container orchestration tool.
 1. Amazon Web Services.  Cloud based tools for hosting services and content.
+1. React.  Client side javascript framework.
+1. React Hooks.  Functional style for React.
 
 ## YouTube Videos ##
 1. Quick tutorial on REST using node.js/express/mongodb. <https://www.youtube.com/watch?v=fgTGADljAeg>
+2. React Hooks.
 
 
