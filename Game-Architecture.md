@@ -1,4 +1,5 @@
 <img src="/doc/spacewar-v3.pdf"></img>
+![](https://github.com/markcornwell/spacewar/doc/specewar-v3.pdf)
 
 # Overview #
 Our system is made up of a set of services that interact with the user through a web browser and each other.  We have decomposed our system into the following components:
