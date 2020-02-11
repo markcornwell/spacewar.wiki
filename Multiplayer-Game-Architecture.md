@@ -2,7 +2,7 @@
 ![spacewar architecture diagram](https://github.com/markcornwell/spacewar/blob/master/doc/spacewar-v4-Page-1.png)
 
 # Overview #
-Our system is made up of a set of services that interact with the user through a web browser and each other.  We have decomposed our system into the following components:
+Our system is made up of a set of services that interact with the user through a web browser and each other. The system is composed of decomposed the following components:
 
 ## Welcome Server ##
 __Function:__ The entry URL for the user.  Visiting this URL sends an App that runs in the user's browser to provide a responsive interface.  
