@@ -12,7 +12,7 @@ __Notes:__ Because the function of the welcome server is to simply deliver the A
 ## Welcome App ##
 __Function:__  The welcome app manages the user interface.  Is responsible for rendering the list of games available to the user.  It provides buttons, icons, and panels that the user manipulates to browse, create, and join games.  
 
-__Notes:__ It functions by manipulating the dom tree and communicating out to cloud based services.  We can leverage a modern browser side javascript framework such as React.
+__Notes:__ It functions by manipulating the DOM tree and communicating out to cloud based services.  We leverage React -- a modern client side javascript framework -- made open source by Facebook.
 
 ## Matchmaker Service ##
 __Function:__  Manages the pairing of users.  Keeps track of user games created, games joined by other players.  Manages filling in the game cards for play, passes completed cards on to the instance manager, and connects the users to the executing game instances.  The matchmaker serializes its state out to the Game database.  
