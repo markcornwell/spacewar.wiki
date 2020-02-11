@@ -1,5 +1,5 @@
 
-![](https://github.com/markcornwell/spacewar/doc/spacewar-v3.pdf)
+![spacewar architecture diagram](https://github.com/markcornwell/spacewar/doc/spacewar-v4.png)
 
 # Overview #
 Our system is made up of a set of services that interact with the user through a web browser and each other.  We have decomposed our system into the following components:
