@@ -5,7 +5,7 @@
 Our system is made up of a set of services that interact with the user through a web browser and each other.  We have decomposed our system into the following components:
 
 ## Welcome Server ##
-The entry URL for the user.  Visiting this URL sends an App that runs in the user's browser to provide a responsive interface.  The function of the welcome server is to simply deliver the App.  As the app runs it will transform the DOM tree and communicate back to the other services.
+The entry URL for the user.  Visiting this URL sends an App that runs in the user's browser to provide a responsive interface.  The function of the welcome server is to simply deliver the App.  As such it can be served as a static website from a service such as Amazon S3.
 
 ## Welcome App ##
 The welcome app manages the user interface.  Is responsible for rendering the list of games available to the user.  It provides buttons, icons, and panels that the user manipulates to browse, create, and join games.
