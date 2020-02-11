@@ -25,4 +25,8 @@ A MongoDB based record of the games both requested and in progress to support th
 ## Game Client ##
 (Labelled Spacewar Client in the diagram). Manages the rending of the ships on the screen on the reading of the controls.  Accepts the state -- the positions, and orientations of the ships, stars, missiles on the screen and renders them in a canvas element in the browser.  Sends the control positions to the Game Server about 20 to 60 times a second to maintain the feel of direct control of the ships.
 
+## Docker ##
+Manages containerized game clients.  Game client images are started up as needed to support a large population of users.  This should be able to about 1000 simultaneous users.  This could scale to 50,000 with proper orchestration.  Containerized services managed by Kubernetes with an ISTIO service mesh is our target architecture for full scale operation.  In this case Docker will need to manage and scale containerized versions of all the services appropriately.  Hence the desire to maintain statelessness much as we can.
+
+
 
