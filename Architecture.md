@@ -1,0 +1,27 @@
+<img src="doc/spacewar-v3.pdf">
+
+# Components #
+Our system is made up of a set of services that interact with the user through a web browser and each other.  We have decomposed our system into the following components:
+
+## Welcome Server ##
+The entry URL for the user.  Visiting this URL sends a React App that runs in the user's browser to provide a responsive interface.  The function of the server is to simply deliver the App.
+
+## Welcome App ##
+The welcome app manages the user interface.  Is responsible for rendering the list of games available to the user.  It provides buttons, icons, and panels that the user manipulates to browse, create, and join games.
+
+## Matchmaker ##
+Manages the pairing of users.  Keeps track of user games created, games joined by other players.  Manages filling in the game cards for play, passes completed cards on to the instance manager, and connects the users to the executing game instances.
+
+## Instance Manager ##
+Accepts the completed pairings from the matchmaker and creates the game instances needed to support the user.  Instances will persist for a time long as one user is present.  Instances disappear when both users exit.
+
+## Game Server ##
+Manages the physics of the game.  The locations of the ships, physics, movement of missiles, collisions, etc.  Sends the state of the game to the game clients at about 60 frames a second to match the browser refresh rate.  Uses websockets for this communication.  Also receives the commands from the user's controls as communicated by the game clients executing in the browser.
+
+## Game Database ##
+A MongoDB based record of the games both requested and in progress to support the functions of the Matchmaker and Instance Manager.  Intent is that the Instance Manager and Matchmaker can be stateless persisting anything they need in the MongoDB.  Also open the way to sharding the data if we need to scale.
+
+## Game Client ##
+Manages the rending of the ships on the screen on the reading of the controls.  Accepts the state -- the positions, and orientations of the ships, stars, missiles on the screen and renders them in a canvas element in the browser.  Sends the control positions to the Game Server about 20 to 60 times a second to maintain the feel of direct control of the ships.
+
+
